@@ -1,4 +1,8 @@
-# React + TypeScript + Vite
+# Hubble-website
+
+Ce dépôt contient le site web de Hubble. Ci-dessous se trouve la description du template initial utilisé (React + TypeScript + Vite).
+
+## React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
@@ -71,3 +75,5 @@ export default defineConfig([
   },
 ])
 ```
+
+````
